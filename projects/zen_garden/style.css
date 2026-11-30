@@ -52,10 +52,27 @@ p {
     padding-left:0px;
     justify-content:space-around;
     border: 2px black solid;
-    font:;
+    font-weight: bold;
 }
-
 #branding img{
     width:75vw;
     margin-left:12.5vw;
     padding:0;
+}
+.redaction-20-regular {
+  font-family: "Redaction 20", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-20-bold {
+  font-family: "Redaction 20", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.redaction-20-regular-italic {
+  font-family: "Redaction 20", serif;
+  font-weight: 400;
+  font-style: italic;
+}
