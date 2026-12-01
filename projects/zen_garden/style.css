@@ -10,7 +10,7 @@
 
 body{
     background-color:#ffb5b5;
-    font-family: "Redaction 20",Regular Italic;
+    font-family: "Redaction 20",Italic;
   
 }
 #disclaimer{
@@ -124,5 +124,9 @@ p {
 }
 
 .event h3 a{
+    color:#ec729c;
+}
+
+.card a, .date{
     color:#ec729c;
 }
