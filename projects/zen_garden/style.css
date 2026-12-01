@@ -82,3 +82,47 @@ p {
     padding:1;
     margin:1;
 }
+
+.hero-text{
+    text-align:center;
+}
+
+.hero-text h1{
+    color:#ec729c;
+    font-weight:bold;
+}
+
+.card-list{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin:0 auto;
+    padding:0;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit:cover;
+}
+
+#news h2{
+    color:#ec729c;
+}
+.more-link a{
+    text-decoration:none;
+    color:#ec729c;
+    border: 1px black solid;
+    background-color:#ffcbcb;
+    padding:2px;
+}
+
+.event-date{
+    color:black;
+}
+
+.event h3 a{
+    color:#ec729c;
+}
