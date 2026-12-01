@@ -130,3 +130,23 @@ p {
 .card a, .date{
     color:#ec729c;
 }
+
+@media(max-width:600px){
+
+    #disclaimer{
+        font-size: 1rem;
+    }
+    .menu{
+        flex-wrap:wrap;
+        padding:10px;
+
+    }
+    .menu-item{
+        padding:10px;
+    }
+
+    #utility-nav ul{
+        flex-wrap:wrap;
+    }
+}
+
