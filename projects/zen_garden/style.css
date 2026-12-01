@@ -76,3 +76,9 @@ p {
   font-weight: 400;
   font-style: italic;
 }
+
+.hero-image{
+    width:95vw;
+    padding:1;
+    margin:1;
+}
