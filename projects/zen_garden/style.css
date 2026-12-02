@@ -158,20 +158,28 @@ p {
     padding: 0;
 }
 
-@media(max-width:600px){
-
-    #disclaimer{
-        font-size: 1rem;
-    }
-    .menu{
-        flex-wrap:wrap;
-        padding:10px;
-
-    }
-    .menu-item{
-        padding:10px;
+@media (max-width: 600px) {
+    #utility-nav ul,
+    #main-nav .menu {
+        flex-direction: column;
+        text-align: center;
     }
 
-    #utility-nav ul{
-        flex-wrap:wrap;
+    .submenu {
+        position: static;
     }
+
+    .card-list,
+    .quick-link-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+    }
+
+    #site-footer {
+        grid-template-columns: 1fr;
+    }
+}
+
