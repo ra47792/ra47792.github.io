@@ -8,6 +8,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Redaction+20:ital,wght@0,400;0,700;1,400&display=swap');
 
+a{
+    color:black;
+}
+
 body{
     background-color:#ffb5b5;
     font-family: "Redaction 20",Italic;
@@ -18,6 +22,11 @@ body{
     border:2px solid #333;
     padding:5px;
 }
+
+#disclaimer p{
+    color: black;
+}
+
 #utility-nav ul{
     display:flex;
     list-style:none;
@@ -156,6 +165,23 @@ p {
 .quick-link-list {
     list-style: none;
     padding: 0;
+}
+
+#social{
+    width: 30vw;
+
+}
+
+#legal p{
+    color: black;
+}
+
+#footer-nav p{
+    color: black;
+}
+
+#main p{
+    color: black;
 }
 
 @media (max-width: 600px) {
