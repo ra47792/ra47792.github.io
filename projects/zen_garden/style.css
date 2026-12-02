@@ -131,6 +131,33 @@ p {
     color:#ec729c;
 }
 
+.quick-link-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.quick-link-list a{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background:#ffcbcb;
+    padding: 18px;
+    text-decoration: none;
+    color:#ec729c;
+    border-radius: 6px;
+}
+
+.quick-link-list img {
+    width: 30px;
+}
+
+.event-list,
+.quick-link-list {
+    list-style: none;
+    padding: 0;
+}
+
 @media(max-width:600px){
 
     #disclaimer{
@@ -148,5 +175,3 @@ p {
     #utility-nav ul{
         flex-wrap:wrap;
     }
-}
-
