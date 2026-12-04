@@ -168,7 +168,7 @@ p {
 }
 
 #social{
-    width: 30vw;
+    width: 200px;
 
 }
 
@@ -182,6 +182,10 @@ p {
 
 #main p{
     color: black;
+}
+
+#district-contact img{
+    width: 300px;
 }
 
 @media (max-width: 600px) {
@@ -208,4 +212,3 @@ p {
         grid-template-columns: 1fr;
     }
 }
-
